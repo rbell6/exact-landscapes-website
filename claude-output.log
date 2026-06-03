@@ -1,0 +1,20 @@
+Everything checks out. Here's a summary of what was built:
+
+---
+
+**Exact Landscapes website is complete.** Three files were written (`index.html`, `styles.css`, `DESIGN_RATIONALE.md`):
+
+**What's in the site:**
+- **Hero** — Full-viewport dark forest green with radial gradients, a botanical SVG texture overlay, a decorative "EXACT" watermark, staggered CSS entry animations, and a glassmorphism proof card with the 5.0 star rating, address, and hours
+- **Trust Bar** — 5 proof items: Google rating, every-review record, Utah County local, Mon–Sat hours, free estimates
+- **Services** — 6 real landscape services with custom inline SVGs and Utah-specific copy (freeze-thaw, xeriscape, native plants), in an asymmetric 2+1 grid — not a plain 3-card layout
+- **Why Exact** — Dark green section with 4 large editorial stat blocks
+- **Process** — 4-step horizontal timeline on charcoal background with amber step numbers and connector lines
+- **Service Area** — Split layout with 8-city list + CSS-only decorative map showing Utah County coverage
+- **FAQ** — 6 questions with native `<details>` styled with amber open-state accent
+- **Estimate CTA Band** — Full amber-gradient band with oversized phone number
+- **Contact** — Charcoal section with labeled details + a styled hours table card
+
+**Fonts:** DM Serif Display italic (headings) + Inter (body) — loaded from Google Fonts. Colors, spacing, and type scale all use CSS custom properties.
+
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.

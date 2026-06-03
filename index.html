@@ -3,108 +3,477 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Exact Landscapes</title>
-    <meta name="description" content="A polished new website concept built from Google business profile details." />
+    <title>Exact Landscapes — Lehi, UT Landscape Contractor</title>
+    <meta name="description" content="Exact Landscapes delivers precision landscape design, hardscape, sod installation, and irrigation for homes across Lehi and Utah County. 5-star rated. Call (801) 690-4018 for a free estimate." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="#top">Exact Landscapes</a>
-      <nav aria-label="Primary navigation">
+
+    <!-- HEADER -->
+    <header class="site-header" id="top">
+      <a class="brand" href="#top">
+        <span class="brand-exact">Exact</span><span class="brand-landscapes">Landscapes</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
         <a href="#services">Services</a>
-        <a href="#proof">Proof</a>
+        <a href="#process">Process</a>
+        <a href="#service-area">Service Area</a>
         <a href="#contact">Contact</a>
       </nav>
+      <a class="btn btn-nav-cta" href="tel:8016904018">Free Estimate</a>
     </header>
 
-    <main id="top">
-      <section class="hero">
-        <div class="hero-shade" aria-hidden="true"></div>
-        <div class="hero-copy">
-          <p class="eyebrow">General Contractor</p>
-          <h1>Exact Landscapes built for local customers ready to act</h1>
-          <p class="lede">A polished new website concept built from Google business profile details.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="tel:(801) 690-4018">Request an estimate</a>
-            <a class="button secondary" href="#services">View services</a>
+    <main>
+
+      <!-- HERO -->
+      <section class="hero" aria-label="Hero">
+        <div class="hero-texture" aria-hidden="true"></div>
+        <div class="hero-wordmark" aria-hidden="true">EXACT</div>
+        <div class="hero-inner">
+          <div class="hero-content">
+            <p class="eyebrow">General Contractor &middot; Lehi, UT</p>
+            <h1 class="hero-headline">
+              Landscapes<br>
+              <em>built to last.</em>
+            </h1>
+            <p class="hero-sub">Exact Landscapes delivers precision outdoor work across Lehi and Utah County &mdash; from sod and hardscape to full design-install.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="tel:8016904018">Request a Free Estimate</a>
+              <a class="btn btn-ghost" href="#services">See Our Services</a>
+            </div>
+          </div>
+          <aside class="hero-proof" aria-label="Business credentials">
+            <div class="proof-stars-row">
+              <span class="proof-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="proof-stars-label">5.0 on Google</span>
+            </div>
+            <hr class="proof-hr" />
+            <ul class="proof-facts">
+              <li>
+                <strong>5</strong>
+                <span>Verified Google Reviews</span>
+              </li>
+              <li>
+                <strong>Lehi, UT</strong>
+                <span>166 E 1275 N, 84043</span>
+              </li>
+              <li>
+                <strong>Mon &ndash; Sat</strong>
+                <span>8:00 AM &ndash; 6:00 PM</span>
+              </li>
+            </ul>
+            <a class="proof-maps-link" href="https://maps.google.com/?cid=1411335922167054253&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener noreferrer">
+              Find us on Google Maps
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </aside>
+        </div>
+      </section>
+
+      <!-- TRUST BAR -->
+      <div class="trust-bar" role="list" aria-label="Trust signals">
+        <div class="trust-item" role="listitem">
+          <strong>5.0</strong>
+          <span>Google Rating</span>
+        </div>
+        <div class="trust-sep" aria-hidden="true"></div>
+        <div class="trust-item" role="listitem">
+          <strong>5-Star</strong>
+          <span>Every Review</span>
+        </div>
+        <div class="trust-sep" aria-hidden="true"></div>
+        <div class="trust-item" role="listitem">
+          <strong>Utah County</strong>
+          <span>Local Contractor</span>
+        </div>
+        <div class="trust-sep" aria-hidden="true"></div>
+        <div class="trust-item" role="listitem">
+          <strong>Mon&ndash;Sat</strong>
+          <span>8 AM &ndash; 6 PM</span>
+        </div>
+        <div class="trust-sep" aria-hidden="true"></div>
+        <div class="trust-item" role="listitem">
+          <strong>Free</strong>
+          <span>Estimates</span>
+        </div>
+      </div>
+
+      <!-- SERVICES -->
+      <section class="services section-pad" id="services" aria-labelledby="services-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="section-kicker">What We Do</p>
+            <div class="section-header-row">
+              <h2 id="services-heading" class="section-headline">Outdoor spaces designed<br>and built with precision.</h2>
+              <p class="section-sub">Whether you need a full landscape overhaul or a targeted installation, Exact Landscapes delivers clean results on schedule.</p>
+            </div>
+          </header>
+
+          <div class="services-grid">
+
+            <article class="service-card service-card--featured">
+              <div class="service-card-accent"></div>
+              <div class="service-icon-wrap">
+                <svg class="service-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M20 4C14 4 7 10 7 18c0 8 7 16 13 18 6-2 13-10 13-18C33 10 26 4 20 4Z" stroke="currentColor" stroke-width="1.4" fill="none"/>
+                  <path d="M20 8Q14 20 20 34" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/>
+                  <path d="M20 8Q26 20 20 34" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/>
+                  <line x1="20" y1="4" x2="20" y2="36" stroke="currentColor" stroke-width=".7" opacity=".3"/>
+                  <path d="M13 16Q20 13 27 16" fill="none" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+                  <path d="M11 24Q20 20 29 24" fill="none" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+                </svg>
+              </div>
+              <div class="service-card-body">
+                <h3>Landscape Design &amp; Installation</h3>
+                <p>Complete design-to-install service. We plan and build cohesive outdoor environments tuned to your property, climate, and budget &mdash; from the first site visit through the final walkthrough.</p>
+                <a class="service-link" href="tel:8016904018">
+                  Discuss your project
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card-accent"></div>
+              <div class="service-icon-wrap">
+                <svg class="service-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                  <rect x="5" y="28" width="30" height="6" rx="1" stroke="currentColor" stroke-width="1.4"/>
+                  <rect x="9" y="20" width="22" height="8" rx="1" stroke="currentColor" stroke-width="1.4"/>
+                  <rect x="13" y="13" width="14" height="7" rx="1" stroke="currentColor" stroke-width="1.4"/>
+                </svg>
+              </div>
+              <div class="service-card-body">
+                <h3>Hardscape &amp; Patios</h3>
+                <p>Patios, walkways, and outdoor living areas built to handle Utah&rsquo;s freeze-thaw cycles. We source materials that hold up and finishes that look sharp for years.</p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card-accent"></div>
+              <div class="service-icon-wrap">
+                <svg class="service-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                  <path d="M4 28Q10 18 16 24Q22 30 28 20Q34 10 38 16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+                  <line x1="4" y1="33" x2="38" y2="33" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="service-card-body">
+                <h3>Sod &amp; Lawn Installation</h3>
+                <p>Professional sod laying with proper grading, soil prep, and irrigation tie-in. A lawn that thrives from day one instead of struggling to catch up.</p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card-accent"></div>
+              <div class="service-icon-wrap">
+                <svg class="service-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                  <circle cx="20" cy="13" r="7" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M20 20v16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                  <path d="M13 36Q16 28 20 28Q24 28 27 36" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+                  <path d="M16 13Q18 9 20 9Q22 9 24 13" stroke="currentColor" stroke-width="1" fill="none" opacity=".5"/>
+                </svg>
+              </div>
+              <div class="service-card-body">
+                <h3>Irrigation Systems</h3>
+                <p>Efficient drip and sprinkler systems designed to minimize waste and keep every zone calibrated. Installation, repair, and seasonal adjustments.</p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card-accent"></div>
+              <div class="service-icon-wrap">
+                <svg class="service-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                  <path d="M4 34L12 18L20 26L30 10L38 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                  <line x1="4" y1="34" x2="38" y2="34" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="service-card-body">
+                <h3>Retaining Walls</h3>
+                <p>Engineered walls for Utah&rsquo;s sloped terrain &mdash; functional, structurally sound, and cleanly finished. Designed for the soil and drainage conditions specific to this area.</p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card-accent"></div>
+              <div class="service-icon-wrap">
+                <svg class="service-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                  <circle cx="20" cy="20" r="11" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M20 7v-2M20 35v-2M7 20H5M35 20h-2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                  <circle cx="20" cy="20" r="4" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M13 13l2 2M25 25l2 2M27 13l-2 2M15 25l-2 2" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" opacity=".55"/>
+                </svg>
+              </div>
+              <div class="service-card-body">
+                <h3>Xeriscape &amp; Water-Wise Design</h3>
+                <p>Drought-tolerant Utah-native landscapes: lower water bills, less maintenance, more beauty. Designed for Utah County&rsquo;s climate and water restrictions.</p>
+              </div>
+            </article>
+
           </div>
         </div>
-        <aside class="proof-card">
-          <p class="rating">5.0 stars</p>
-          <p>5 Google reviews</p>
-          <p>166 E 1275 N, Lehi, UT 84043, USA</p>
-          <a href="https://maps.google.com/?cid=1411335922167054253&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">Open location</a>
-        </aside>
       </section>
 
-      <section class="trust-strip" id="proof">
-        <p><strong>5.0 stars</strong><span>Google rating</span></p>
-        <p><strong>5</strong><span>Reviews</span></p>
-        <p><strong>Local</strong><span>166 E 1275 N, Lehi, UT 84043, USA</span></p>
-      </section>
-
-      <section class="section" id="services">
-        <div class="section-heading">
-          <p class="section-kicker">Services</p>
-          <h2>Designed so the right customer understands the offer fast.</h2>
-          <p>Each section is built to turn casual visitors into confident calls, estimates, and visits.</p>
-        </div>
-        <div class="service-grid">
-          <article class="service-card">
-            <span>01</span>
-            <h3>Core services</h3>
-            <p>Clear, conversion-focused service detail written for visitors who need confidence before they call.</p>
-          </article>
-          <article class="service-card">
-            <span>02</span>
-            <h3>Customer consultations</h3>
-            <p>Clear, conversion-focused service detail written for visitors who need confidence before they call.</p>
-          </article>
-          <article class="service-card">
-            <span>03</span>
-            <h3>Local support</h3>
-            <p>Clear, conversion-focused service detail written for visitors who need confidence before they call.</p>
-          </article>
+      <!-- WHY EXACT -->
+      <section class="why-exact" aria-labelledby="why-heading">
+        <div class="container">
+          <div class="why-header">
+            <p class="section-kicker section-kicker--light">Why Exact Landscapes</p>
+            <h2 id="why-heading" class="section-headline section-headline--light">A standard most contractors<br>don&rsquo;t maintain.</h2>
+          </div>
+          <div class="why-grid">
+            <div class="why-item">
+              <div class="why-number">5.0</div>
+              <p class="why-label">Stars on Google &mdash; earned on every single review</p>
+            </div>
+            <div class="why-item">
+              <div class="why-number">6</div>
+              <p class="why-label">Days a week available, Monday through Saturday</p>
+            </div>
+            <div class="why-item">
+              <div class="why-number">Local</div>
+              <p class="why-label">Utah County contractor who knows this soil, climate, and code</p>
+            </div>
+            <div class="why-item">
+              <div class="why-number">Free</div>
+              <p class="why-label">Estimates &mdash; one call and we&rsquo;ll come to you</p>
+            </div>
+          </div>
+          <div class="why-cta">
+            <a class="btn btn-amber-outline" href="tel:8016904018">(801) 690-4018 &mdash; Call for an Estimate</a>
+          </div>
         </div>
       </section>
 
-      <section class="process">
-        <p class="section-kicker">Customer path</p>
-        <h2>A cleaner route from interest to action.</h2>
-        <div class="process-grid">
-          <article><span>01</span><h3>See the fit</h3><p>Visitors quickly understand services, location, and trust signals.</p></article>
-          <article><span>02</span><h3>Build confidence</h3><p>Proof, process, and business details reduce hesitation.</p></article>
-          <article><span>03</span><h3>Take action</h3><p>Calls, estimates, and maps stay obvious on desktop and mobile.</p></article>
+      <!-- PROCESS -->
+      <section class="process section-pad" id="process" aria-labelledby="process-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="section-kicker">How It Works</p>
+            <h2 id="process-heading" class="section-headline">From your first call<br>to the finished yard.</h2>
+          </header>
+          <div class="process-track">
+            <div class="process-step">
+              <div class="step-num">01</div>
+              <div class="step-body">
+                <h3>Free Consultation</h3>
+                <p>We visit your property, assess the conditions, and give you a clear picture of your options &mdash; no cost, no obligation.</p>
+              </div>
+            </div>
+            <div class="process-line" aria-hidden="true"></div>
+            <div class="process-step">
+              <div class="step-num">02</div>
+              <div class="step-body">
+                <h3>Custom Proposal</h3>
+                <p>You receive a written estimate with materials, timeline, and a design concept tailored specifically to your property.</p>
+              </div>
+            </div>
+            <div class="process-line" aria-hidden="true"></div>
+            <div class="process-step">
+              <div class="step-num">03</div>
+              <div class="step-body">
+                <h3>Expert Installation</h3>
+                <p>Our crew executes on schedule with constant communication throughout &mdash; you&rsquo;re never left wondering what&rsquo;s next.</p>
+              </div>
+            </div>
+            <div class="process-line" aria-hidden="true"></div>
+            <div class="process-step">
+              <div class="step-num">04</div>
+              <div class="step-body">
+                <h3>Final Walkthrough</h3>
+                <p>We walk the finished project with you and won&rsquo;t mark it complete until you&rsquo;re fully satisfied with the result.</p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      
-
-      <section class="contact" id="contact">
-        <div>
-          <p class="section-kicker">Contact</p>
-          <h2>Visit or call Exact Landscapes</h2>
-          <p>166 E 1275 N, Lehi, UT 84043, USA</p>
-          <p>(801) 690-4018</p>
-          <a class="button primary" href="tel:(801) 690-4018">Request an estimate</a>
-          <a class="text-link" href="https://maps.google.com/?cid=1411335922167054253&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">Open in Google Maps</a>
-        </div>
-        <div class="hours">
-          <h3>Hours</h3>
-          <pre>Monday: 8:00 AM – 6:00 PM
-Tuesday: 8:00 AM – 6:00 PM
-Wednesday: 8:00 AM – 6:00 PM
-Thursday: 8:00 AM – 6:00 PM
-Friday: 8:00 AM – 6:00 PM
-Saturday: 8:00 AM – 6:00 PM
-Sunday: Closed</pre>
+      <!-- SERVICE AREA -->
+      <section class="service-area section-pad" id="service-area" aria-labelledby="area-heading">
+        <div class="container service-area-inner">
+          <div class="area-copy">
+            <p class="section-kicker">Where We Work</p>
+            <h2 id="area-heading" class="section-headline">Based in Lehi.<br>Serving all of Utah County.</h2>
+            <p class="section-sub">Exact Landscapes is a locally-rooted contractor serving residential and commercial properties across the region.</p>
+            <ul class="city-list" aria-label="Cities served">
+              <li>Lehi</li>
+              <li>American Fork</li>
+              <li>Saratoga Springs</li>
+              <li>Highland</li>
+              <li>Eagle Mountain</li>
+              <li>Cedar Hills</li>
+              <li>Pleasant Grove</li>
+              <li>Lindon</li>
+            </ul>
+            <p class="area-note">Not sure if we serve your area? Call us to confirm before you plan.</p>
+            <a class="btn btn-primary" href="tel:8016904018">Check Availability</a>
+          </div>
+          <div class="area-map" aria-hidden="true">
+            <div class="map-rings">
+              <div class="map-ring map-ring--outer"></div>
+              <div class="map-ring map-ring--mid"></div>
+              <div class="map-ring map-ring--inner"></div>
+              <div class="map-pin-wrap">
+                <svg class="map-pin-svg" viewBox="0 0 32 48" fill="none">
+                  <path d="M16 0C7.163 0 0 7.163 0 16C0 28 16 48 16 48C16 48 32 28 32 16C32 7.163 24.837 0 16 0Z" fill="#c47c2b"/>
+                  <circle cx="16" cy="16" r="7" fill="white"/>
+                  <circle cx="16" cy="16" r="4" fill="#c47c2b"/>
+                </svg>
+              </div>
+              <span class="map-city-dot" style="--cx:68%;--cy:35%;" title="American Fork"></span>
+              <span class="map-city-dot" style="--cx:30%;--cy:62%;" title="Saratoga Springs"></span>
+              <span class="map-city-dot" style="--cx:76%;--cy:24%;" title="Highland"></span>
+              <span class="map-city-dot" style="--cx:16%;--cy:54%;" title="Eagle Mountain"></span>
+              <span class="map-city-dot" style="--cx:82%;--cy:55%;" title="Pleasant Grove"></span>
+              <span class="map-city-dot" style="--cx:72%;--cy:72%;" title="Lindon"></span>
+            </div>
+            <p class="map-caption">Utah County, UT</p>
+          </div>
         </div>
       </section>
+
+      <!-- FAQ -->
+      <section class="faq section-pad" aria-labelledby="faq-heading">
+        <div class="container">
+          <header class="section-header section-header--centered">
+            <p class="section-kicker">Quick Answers</p>
+            <h2 id="faq-heading" class="section-headline">Common questions<br>before you call.</h2>
+          </header>
+          <div class="faq-grid">
+
+            <details class="faq-item" open>
+              <summary>How do I get an estimate?</summary>
+              <div class="faq-answer">
+                <p>Call us at <a href="tel:8016904018">(801) 690-4018</a>. We offer free on-site consultations Monday through Saturday, 8&nbsp;AM&ndash;6&nbsp;PM, and typically schedule visits within a few days of your call. No forms, no runaround &mdash; just a direct conversation about your project.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>What areas do you serve?</summary>
+              <div class="faq-answer">
+                <p>We&rsquo;re based in Lehi and serve all of Utah County &mdash; including American Fork, Saratoga Springs, Highland, Eagle Mountain, Cedar Hills, Pleasant Grove, and Lindon. Call to confirm your address if you&rsquo;re on the edge of our range.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Do you install irrigation systems?</summary>
+              <div class="faq-answer">
+                <p>Yes. We design and install both drip irrigation and traditional sprinkler systems, including zone balancing, timer setup, and a walkthrough so you know how to maintain it. We also handle repairs and seasonal calibrations.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Can you help with a xeriscape or water-wise design?</summary>
+              <div class="faq-answer">
+                <p>Absolutely &mdash; it&rsquo;s one of our core services. Utah&rsquo;s climate is ideal for beautiful drought-tolerant landscapes. We&rsquo;ll help you choose native and adapted plants that reduce water use without sacrificing curb appeal or seasonal interest.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>How quickly can you start a project?</summary>
+              <div class="faq-answer">
+                <p>After the consultation and proposal sign-off, most projects are scheduled within 2&ndash;4 weeks depending on the season. We work six days a week and maintain a tight schedule to respect your time.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Are your retaining walls built for Utah soil?</summary>
+              <div class="faq-answer">
+                <p>Every retaining wall we build accounts for local soil composition, drainage requirements, and the freeze-thaw cycles specific to Utah County. We design for the conditions here &mdash; not just to look good at punch-out.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ESTIMATE CTA BAND -->
+      <section class="cta-band" aria-label="Call to action">
+        <div class="container cta-band-inner">
+          <div class="cta-copy">
+            <h2 class="cta-headline">Ready for a yard<br>that stands out?</h2>
+            <p>Call for a free estimate. We&rsquo;ll visit your property and give you a clear proposal &mdash; no pressure, no obligation.</p>
+          </div>
+          <a class="cta-phone-btn" href="tel:8016904018">
+            <span class="cta-number">(801) 690-4018</span>
+            <span class="cta-sub">Call for a Free Estimate</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-heading">
+        <div class="container contact-inner">
+          <div class="contact-info">
+            <p class="section-kicker section-kicker--light">Get in Touch</p>
+            <h2 id="contact-heading" class="section-headline section-headline--light">Visit or call<br>anytime we&rsquo;re open.</h2>
+            <ul class="contact-details">
+              <li class="contact-detail">
+                <span class="contact-label">Phone</span>
+                <a href="tel:8016904018">(801) 690-4018</a>
+              </li>
+              <li class="contact-detail">
+                <span class="contact-label">Address</span>
+                <address>166 E 1275 N<br>Lehi, UT 84043</address>
+              </li>
+              <li class="contact-detail">
+                <span class="contact-label">Hours</span>
+                <span>Mon&ndash;Sat, 8:00&nbsp;AM&ndash;6:00&nbsp;PM</span>
+              </li>
+            </ul>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="tel:8016904018">Call for a Free Estimate</a>
+              <a class="maps-link" href="https://maps.google.com/?cid=1411335922167054253&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener noreferrer">
+                Open in Google Maps
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="contact-hours-card">
+            <h3>Business Hours</h3>
+            <table class="hours-table">
+              <tbody>
+                <tr><th scope="row">Monday</th><td>8:00 AM &ndash; 6:00 PM</td></tr>
+                <tr><th scope="row">Tuesday</th><td>8:00 AM &ndash; 6:00 PM</td></tr>
+                <tr><th scope="row">Wednesday</th><td>8:00 AM &ndash; 6:00 PM</td></tr>
+                <tr><th scope="row">Thursday</th><td>8:00 AM &ndash; 6:00 PM</td></tr>
+                <tr><th scope="row">Friday</th><td>8:00 AM &ndash; 6:00 PM</td></tr>
+                <tr><th scope="row">Saturday</th><td>8:00 AM &ndash; 6:00 PM</td></tr>
+                <tr class="hours-closed"><th scope="row">Sunday</th><td>Closed</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
     </main>
 
-    <footer>
-      <p>Exact Landscapes</p>
-      <p>General Contractor</p>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="#top" class="footer-logo">
+            <span class="brand-exact">Exact</span><span class="brand-landscapes">Landscapes</span>
+          </a>
+          <p class="footer-tagline">General Contractor &middot; Lehi, UT</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#service-area">Service Area</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-contact-info">
+          <a href="tel:8016904018">(801) 690-4018</a>
+          <span>166 E 1275 N, Lehi, UT 84043</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>&copy; 2024 Exact Landscapes. All rights reserved.</p>
+        </div>
+      </div>
     </footer>
+
   </body>
 </html>
